@@ -1,0 +1,50 @@
+{
+  "key.category.autorefill.general": "Auto Refill & Totem",
+  "key.autorefill.toggle": "Toggle Auto Refill & Totem",
+  "key.autorefill.settings": "Open Auto Refill Settings",
+
+  "screen.autorefill.title": "Auto Refill & Totem Settings",
+  "screen.autorefill.status_mod": "Mod: ",
+  "screen.autorefill.status_refill": "Refill: ",
+  "screen.autorefill.status_totem": "Totem: ",
+
+  "tab.autorefill.general": "General",
+  "tab.autorefill.refill": "Auto Refill",
+  "tab.autorefill.totem": "Auto Totem",
+
+  "option.autorefill.reset": "Reset Defaults",
+  "option.autorefill.enabled": "Mod Active",
+  "option.autorefill.play_sound": "Refill Sound",
+  "option.autorefill.refill_notice": "Refill Actionbar Notice",
+  "option.autorefill.totem_notice": "Totem Actionbar Notice",
+  "option.autorefill.toggle_notice": "Keybind Toggle Notice",
+
+  "option.autorefill.auto_refill": "Auto Refill Items",
+  "option.autorefill.refill_offhand": "Refill Offhand",
+  "option.autorefill.search_hotbar": "Hotbar Fallback",
+  "option.autorefill.match_mode": "Match Mode",
+  "option.autorefill.match_mode.exact_components": "Exact (NBT/Comp)",
+  "option.autorefill.match_mode.same_item": "Same Item Type",
+  "option.autorefill.stack_pref": "Stack Priority",
+  "option.autorefill.stack_pref.largest_first": "Largest Stack",
+  "option.autorefill.stack_pref.smallest_first": "Smallest Stack",
+  "option.autorefill.stack_pref.first_slot": "First Slot",
+  "option.autorefill.refill_delay": "Refill Delay: %st (%sms)",
+
+  "option.autorefill.auto_totem": "Auto Switch Totem",
+  "option.autorefill.totem_mode": "Totem Mode",
+  "option.autorefill.totem_mode.on_pop": "On Pop Only",
+  "option.autorefill.totem_mode.low_health": "Pop + Low HP",
+  "option.autorefill.totem_mode.always_offhand": "Pop + Empty Offhand",
+  "option.autorefill.totem_search_hotbar": "Search Hotbar Too",
+  "option.autorefill.totem_in_gui": "Swap While In GUI",
+  "option.autorefill.totem_delay": "Totem Delay: %st (%sms)",
+  "option.autorefill.low_health_threshold": "Low HP: %s (%s Hearts)",
+  "option.autorefill.low_health_replace_offhand": "Replace Offhand on Low HP",
+
+  "message.autorefill.toggle_prefix": "Auto Refill & Totem: ",
+  "message.autorefill.item_refilled": "Refilled: %s",
+  "message.autorefill.totem_switched": "Totem switched! Spare left: %s",
+  "message.autorefill.totem_equipped": "Totem equipped to Offhand! Spare left: %s",
+  "message.autorefill.totem_empty": "Totem popped! No spare Totem left in inventory!"
+}

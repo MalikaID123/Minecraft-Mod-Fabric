@@ -1,0 +1,42 @@
+{
+  "key.category.chibiplayer.general": "Chibi Player",
+  "key.chibiplayer.toggle": "Toggle Chibi Mode",
+  "key.chibiplayer.settings": "Open Chibi Settings",
+
+  "screen.chibiplayer.title": "Chibi Player Settings",
+  "screen.chibiplayer.preview_title": "Live 3D Preview",
+  "screen.chibiplayer.preview_no_player": "Join a world to see Live 3D Preview",
+  "screen.chibiplayer.visual_height": "Visual: %s blocks",
+  "screen.chibiplayer.hitbox_unchanged": "Hitbox: 1.80m | Eye: 1.62m (Unchanged)",
+  "screen.chibiplayer.toggle_notice": "Chibi Player: ",
+
+  "option.chibiplayer.enabled": "Chibi Mode",
+  "option.chibiplayer.target_mode": "Apply To",
+  "option.chibiplayer.preset": "Preset",
+  "option.chibiplayer.overall_scale": "Overall Scale: %sx",
+  "option.chibiplayer.head_scale": "Head Scale: %sx",
+  "option.chibiplayer.body_scale": "Body & Arms: %sx",
+  "option.chibiplayer.leg_scale_y": "Leg Length: %sx",
+  "option.chibiplayer.adjust_nametag": "Adjust NameTag",
+  "option.chibiplayer.adjust_shadow": "Adjust Shadow",
+  "option.chibiplayer.adjust_sitting": "Sitting Offset",
+  "option.chibiplayer.include_mannequins": "Include Mannequins",
+  "option.chibiplayer.first_person_hand": "1st-Person Hand",
+  "option.chibiplayer.toggle_notice": "Toggle Notice",
+  "option.chibiplayer.reset": "Reset Default",
+
+  "target.chibiplayer.all_players": "All Players",
+  "target.chibiplayer.self_only": "Self Only",
+
+  "preset.chibiplayer.classic": "Classic Chibi",
+  "preset.chibiplayer.kawaii": "Kawaii Chibi",
+  "preset.chibiplayer.pocket": "Pocket Chibi",
+  "preset.chibiplayer.mini": "Mini Player",
+  "preset.chibiplayer.custom": "Custom",
+
+  "preset.chibiplayer.short.classic": "Classic",
+  "preset.chibiplayer.short.kawaii": "Kawaii",
+  "preset.chibiplayer.short.pocket": "Pocket",
+  "preset.chibiplayer.short.mini": "Mini",
+  "preset.chibiplayer.short.custom": "Custom"
+}

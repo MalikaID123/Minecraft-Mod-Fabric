@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "chibiplayer",
+  "version": "${version}",
+  "name": "Chibi Player",
+  "description": "Mengubah tampilan visual karakter/skin player menjadi versi chibi imut di sisi client tanpa mengubah ketinggian player, hitbox, maupun eye-height.",
+  "authors": [
+    "Custom"
+  ],
+  "license": "MIT",
+  "icon": "assets/chibiplayer/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.custom.chibiplayer.ChibiPlayerClient"
+    ],
+    "modmenu": [
+      "com.custom.chibiplayer.compat.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "chibiplayer.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

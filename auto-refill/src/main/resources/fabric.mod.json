@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "autorefill",
+  "version": "${version}",
+  "name": "Auto Refill & Totem",
+  "description": "Otomatis mengisi ulang block/item yang habis di tangan dari inventory serta Auto Switch Totem of Undying saat Totem pecah (client-side, kompatibel Singleplayer & Multiplayer).",
+  "authors": [
+    "Custom"
+  ],
+  "license": "MIT",
+  "icon": "assets/autorefill/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.custom.autorefill.AutoRefillClient"
+    ],
+    "modmenu": [
+      "com.custom.autorefill.compat.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "autorefill.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

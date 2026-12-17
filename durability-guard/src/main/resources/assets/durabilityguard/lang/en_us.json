@@ -1,0 +1,7 @@
+{
+  "message.durabilityguard.tool_locked": "⚠ %s reached 1 durability! Repair it before using.",
+  "message.durabilityguard.armor_depleted": "⚠ %s reached 1 durability! Armor defense & enchantments disabled until repaired.",
+  "tooltip.durabilityguard.tool_locked": "⚠ Locked at 1 Durability — Repair to use",
+  "tooltip.durabilityguard.armor_depleted": "⚠ 1 Durability — Armor defense & enchantments disabled (except Mending/Unbreaking)",
+  "tooltip.durabilityguard.protected": "🛡 Protected by Durability Guard (stops safely at 1 durability)"
+}

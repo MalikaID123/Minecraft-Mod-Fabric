@@ -1,0 +1,67 @@
+{
+  "key.category.keyboardmacro.general": "Keyboard Macro",
+  "key.keyboardmacro.settings": "Buka Pengaturan Macro",
+  "key.keyboardmacro.toggle": "Master Toggle ON/OFF",
+  "key.keyboardmacro.panic_stop": "Hentikan Semua Macro (Darurat)",
+
+  "screen.keyboardmacro.title": "Pengaturan Keyboard Macro",
+  "screen.keyboardmacro.presets_header": "Preset (%s)",
+  "screen.keyboardmacro.editor_header": "Editor Preset",
+  "screen.keyboardmacro.no_preset": "Belum ada preset dipilih",
+
+  "option.keyboardmacro.enabled": "Mod",
+  "option.keyboardmacro.hud": "HUD",
+  "option.keyboardmacro.auto_stop_gui": "Auto-Stop GUI",
+  "option.keyboardmacro.notice": "Notif",
+  "option.keyboardmacro.concurrent": "Multi-Jalan",
+
+  "option.keyboardmacro.preset_name": "Nama Preset",
+  "option.keyboardmacro.preset_enabled": "Preset",
+  "option.keyboardmacro.trigger_key": "Trigger",
+  "option.keyboardmacro.mode": "Mode",
+  "option.keyboardmacro.block_trigger": "Blokir Asli",
+  "option.keyboardmacro.loop_interval": "Jeda Loop (ms)",
+
+  "mode.keyboardmacro.once": "Sekali Jalan",
+  "mode.keyboardmacro.once.short": "Sekali",
+  "mode.keyboardmacro.hold_repeat": "Tahan Ulang",
+  "mode.keyboardmacro.hold_repeat.short": "Tahan",
+  "mode.keyboardmacro.toggle_loop": "Toggle Loop",
+  "mode.keyboardmacro.toggle_loop.short": "Loop",
+
+  "button.keyboardmacro.new_preset": "+ Baru",
+  "button.keyboardmacro.duplicate_preset": "Dupl",
+  "button.keyboardmacro.delete_preset": "Hapus",
+  "button.keyboardmacro.stop_all": "Stop Semua Macro",
+  "button.keyboardmacro.reset": "Reset Awal",
+  "button.keyboardmacro.capture_waiting": "> Tekan tombol... <",
+  "button.keyboardmacro.unbound": "- Kosong -",
+
+  "column.keyboardmacro.step": "#",
+  "column.keyboardmacro.active": "On",
+  "column.keyboardmacro.key": "Key Macro (Maks 6)",
+  "column.keyboardmacro.delay": "Jeda (ms)",
+  "column.keyboardmacro.hold": "Tahan (ms)",
+
+  "tooltip.keyboardmacro.trigger_capture": "Klik, lalu tekan tombol keyboard atau mouse mana saja. ESC batal, Del/Backspace kosongkan.",
+  "tooltip.keyboardmacro.step_capture": "Klik, lalu tekan tombol keyboard atau mouse yang akan dijalankan pada langkah ini. ESC batal, Del kosongkan.",
+  "tooltip.keyboardmacro.delay_ms": "Jeda dalam milidetik SETELAH tombol ini sebelum lanjut ke langkah berikutnya (0-60000 ms). Info: 1 tick MC = 50 ms.",
+  "tooltip.keyboardmacro.hold_ms": "Durasi tombol ditahan dalam milidetik (0 = tap instan, 50 ms disarankan agar aksi/gerakan terbaca tick).",
+  "tooltip.keyboardmacro.loop_interval": "Jeda tambahan antar-pengulangan pada mode Tahan Ulang / Toggle Loop (0-60000 ms).",
+  "tooltip.keyboardmacro.block_trigger": "Mencegah aksi bawaan tombol trigger ikut terpencet saat preset macro dijalankan.",
+
+  "hint.keyboardmacro.capturing": "Merekam tombol: tekan tombol keyboard/mouse (ESC = batal, Del/Backspace = kosongkan)",
+  "hint.keyboardmacro.timeline_empty": "Alur: Isi minimal 1 Key Macro di atas agar preset dapat berjalan.",
+  "hint.keyboardmacro.timeline_prefix": "Alur: ",
+  "hint.keyboardmacro.total_ms": "Total: %sms",
+  "hint.keyboardmacro.conflict": "Trigger bentrok dengan: %s",
+  "hint.keyboardmacro.subtick_tip": "Info: 1 tick MC = 50ms. Disarankan jeda >=50ms untuk combo ganti slot + klik.",
+
+  "overlay.keyboardmacro.master_prefix": "Keyboard Macro: ",
+  "overlay.keyboardmacro.loop_started": "Macro Loop AKTIF: ",
+  "overlay.keyboardmacro.loop_stopped": "Macro Loop MATI: ",
+  "overlay.keyboardmacro.panic_stopped": "Semua macro aktif dihentikan!",
+
+  "hud.keyboardmacro.title": "MACRO",
+  "hud.keyboardmacro.step": "%s [%s/%s]"
+}

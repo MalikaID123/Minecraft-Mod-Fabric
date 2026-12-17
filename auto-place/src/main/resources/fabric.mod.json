@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "autoplace",
+  "version": "${version}",
+  "name": "Auto Place",
+  "description": "Mod client-side dengan 2 menu pengaturan: Auto Place (otomatis memasang block dari Off-Hand atau Random Hotbar tepat pada block yang baru dihancurkan) dan Random Block Place (acak slot hotbar terpilih sesuai persentase lengkap dengan tanda visual pada hotbar HUD).",
+  "authors": [
+    "Custom"
+  ],
+  "license": "MIT",
+  "icon": "assets/autoplace/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.custom.autoplace.AutoPlaceClient"
+    ],
+    "modmenu": [
+      "com.custom.autoplace.compat.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "autoplace.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

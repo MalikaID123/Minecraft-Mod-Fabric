@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "dynamicthirdperson",
+  "version": "${version}",
+  "name": "Dynamic Third Person",
+  "description": "Kamera orang ketiga dinamis bergaya Over-the-Shoulder & 360° Action-RPG dengan slider kontrol lengkap, toggle ON/OFF, crosshair dinamis, situational zoom, dan auto-fade karakter dekat tembok.",
+  "authors": [
+    "Custom"
+  ],
+  "license": "MIT",
+  "icon": "assets/dynamicthirdperson/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.custom.dynamicthirdperson.DynamicThirdPersonClient"
+    ],
+    "modmenu": [
+      "com.custom.dynamicthirdperson.compat.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "dynamicthirdperson.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "durabilityguard",
+  "version": "${version}",
+  "name": "Durability Guard",
+  "description": "Melindungi 18 kategori tool/weapon serta seluruh Armor yang memiliki enchantment Mending dan/atau Unbreaking agar berhenti di durability 1 (aman untuk FTB Ultimine). Tool/weapon terkunci hingga diperbaiki, sedangkan pertahanan & enchantment Armor dinonaktifkan kecuali Mending/Unbreaking.",
+  "authors": [
+    "Custom"
+  ],
+  "license": "MIT",
+  "icon": "assets/durabilityguard/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.custom.durabilityguard.DurabilityGuardMod"
+    ],
+    "client": [
+      "com.custom.durabilityguard.DurabilityGuardClient"
+    ]
+  },
+  "mixins": [
+    "durabilityguard.mixins.json",
+    {
+      "config": "durabilityguard.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

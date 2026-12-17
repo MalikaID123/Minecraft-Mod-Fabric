@@ -1,0 +1,64 @@
+{
+  "key.category.autoplace.general": "Auto Place",
+  "key.autoplace.toggle_auto_place": "Toggle Auto Place",
+  "key.autoplace.toggle_random_block": "Toggle Random Block Place",
+  "key.autoplace.settings": "Open Auto Place Settings",
+
+  "screen.autoplace.title": "Auto Place — Settings",
+  "screen.autoplace.status_auto": "Auto Place: ",
+  "screen.autoplace.status_random": "Random Block: ",
+  "screen.autoplace.status_source": "Source: ",
+  "screen.autoplace.source_random": "Random Hotbar",
+  "screen.autoplace.source_offhand": "Off-Hand",
+
+  "tab.autoplace.auto_place": "Auto Place",
+  "tab.autoplace.random_block": "Random Block Place",
+
+  "option.autoplace.auto_enabled": "Auto Place",
+  "option.autoplace.use_random_hotbar": "Use Random Block Place",
+  "option.autoplace.anti_rebreak": "Anti Re-Break Guard",
+  "option.autoplace.skip_same_block": "Skip Same Block",
+  "option.autoplace.place_delay": "Place Delay: %s tick (%s ms)",
+  "option.autoplace.swing_hand": "Swing Hand Animation",
+  "option.autoplace.show_notice": "Toggle Overlay Notice",
+
+  "option.autoplace.random_enabled": "Random Block",
+  "option.autoplace.random_manual": "Manual Swap",
+  "option.autoplace.only_selected_slot": "Only Selected Slot",
+  "option.autoplace.show_markers": "Hotbar Marker",
+  "option.autoplace.show_percent": "Hotbar % Badge",
+  "option.autoplace.marker_color": "Color",
+  "option.autoplace.reset": "Reset Default",
+
+  "button.autoplace.equalize": "Split Evenly",
+  "button.autoplace.normalize": "Normalize 100%",
+  "button.autoplace.clear_slots": "Clear Slots",
+
+  "color.autoplace.aqua": "Aqua",
+  "color.autoplace.gold": "Gold",
+  "color.autoplace.green": "Green",
+  "color.autoplace.magenta": "Magenta",
+  "color.autoplace.red": "Red",
+  "color.autoplace.white": "White",
+
+  "screen.autoplace.auto_hint_offhand": "Break a block to auto-place the block currently held in your Off-Hand.",
+  "screen.autoplace.auto_hint_random": "Combined mode active: Auto Place randomly draws blocks from your selected hotbar slots without scrambling them.",
+  "screen.autoplace.hotbar_picker_hint": "Click hotbar slots (1-9) to toggle selection for Random Block Place:",
+  "screen.autoplace.slot_slider": "#%s: %s%% (%s%%)",
+  "screen.autoplace.slot_slider_off": "#%s: OFF",
+  "screen.autoplace.weight_summary": "Selected Slots: %s/9  |  Raw Total: %s%%  |  Effective ratios auto-normalized to 100%%",
+  "screen.autoplace.weight_summary_empty": "No hotbar slots selected. Click any slot (1-9) above to enable it.",
+
+  "tooltip.autoplace.auto_enabled": "Automatically places a replacement block at the exact position of a block you just broke.",
+  "tooltip.autoplace.use_random_hotbar": "When both Auto Place and Random Block Place are ON, pulls random blocks directly from selected hotbar slots while keeping your tool in Main Hand. Falls back to Off-Hand if no random slot has a block.",
+  "tooltip.autoplace.anti_rebreak": "Prevents immediately re-breaking the block that Auto Place just placed while holding Left-Click.",
+  "tooltip.autoplace.skip_same_block": "Skip Auto Place if the broken block is the exact same block type as the replacement block.",
+  "tooltip.autoplace.place_delay": "Delay before executing Auto Place after a block is broken. 0 tick is instant (end of same tick, packet-safe).",
+  "tooltip.autoplace.random_manual": "Automatically switches your active hotbar slot randomly after placing a block manually with Right-Click.",
+  "tooltip.autoplace.only_selected_slot": "On manual placement, only swap randomly if the slot you placed from is one of the selected hotbar slots.",
+  "tooltip.autoplace.equalize": "Distribute 100% evenly across all currently selected hotbar slots.",
+  "tooltip.autoplace.normalize": "Scale current slot weights proportionally so they sum to exactly 100%.",
+
+  "message.autoplace.auto_toggle_prefix": "Auto Place: ",
+  "message.autoplace.random_toggle_prefix": "Random Block Place: "
+}

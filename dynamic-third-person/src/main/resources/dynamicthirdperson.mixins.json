@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.custom.dynamicthirdperson.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "CameraMixin",
+    "HudCrosshairMixin",
+    "KeyboardInputMixin",
+    "LivingEntityRendererMixin",
+    "LivingEntityRenderStateMixin",
+    "MinecraftPickMixin",
+    "MouseHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

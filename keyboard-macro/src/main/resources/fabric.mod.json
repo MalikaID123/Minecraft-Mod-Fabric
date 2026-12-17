@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "keyboardmacro",
+  "version": "${version}",
+  "name": "Keyboard Macro",
+  "description": "Mod keyboard & mouse macro yang dapat dikustomisasi di Mod Settings: banyak preset, nama preset, key trigger, hingga 6 key macro dengan jeda (ms) & durasi tahan (ms), mode Once/Hold/Toggle Loop, dan fitur pengaman anti-stuck.",
+  "authors": [
+    "Custom"
+  ],
+  "license": "MIT",
+  "icon": "assets/keyboardmacro/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.custom.keyboardmacro.KeyboardMacroClient"
+    ],
+    "modmenu": [
+      "com.custom.keyboardmacro.compat.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "keyboardmacro.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

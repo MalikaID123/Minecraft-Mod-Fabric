@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "com.custom.chibiplayer.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AvatarRenderStateMixin",
+    "AvatarRendererMixin",
+    "LivingEntityRendererMixin",
+    "ModelMixin",
+    "ModelPartMixin",
+    "PlayerModelMixin",
+    "WingsLayerMixin",
+    "CapeLayerMixin",
+    "ParrotOnShoulderLayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

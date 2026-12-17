@@ -1,0 +1,50 @@
+{
+  "key.category.autorefill.general": "Auto Refill & Totem",
+  "key.autorefill.toggle": "Aktif/Nonaktifkan Auto Refill & Totem",
+  "key.autorefill.settings": "Buka Pengaturan Auto Refill",
+
+  "screen.autorefill.title": "Pengaturan Auto Refill & Totem",
+  "screen.autorefill.status_mod": "Mod: ",
+  "screen.autorefill.status_refill": "Refill: ",
+  "screen.autorefill.status_totem": "Totem: ",
+
+  "tab.autorefill.general": "Umum",
+  "tab.autorefill.refill": "Auto Refill",
+  "tab.autorefill.totem": "Auto Totem",
+
+  "option.autorefill.reset": "Reset Default",
+  "option.autorefill.enabled": "Status Mod",
+  "option.autorefill.play_sound": "Suara Refill",
+  "option.autorefill.refill_notice": "Notifikasi Refill Item",
+  "option.autorefill.totem_notice": "Notifikasi Totem",
+  "option.autorefill.toggle_notice": "Notifikasi Tombol Toggle",
+
+  "option.autorefill.auto_refill": "Auto Refill Block/Item",
+  "option.autorefill.refill_offhand": "Refill Offhand",
+  "option.autorefill.search_hotbar": "Cari di Hotbar Lain",
+  "option.autorefill.match_mode": "Kecocokan Item",
+  "option.autorefill.match_mode.exact_components": "Persis (Komponen)",
+  "option.autorefill.match_mode.same_item": "Jenis Item Sama",
+  "option.autorefill.stack_pref": "Prioritas Stack",
+  "option.autorefill.stack_pref.largest_first": "Stack Terbanyak",
+  "option.autorefill.stack_pref.smallest_first": "Stack Terkecil",
+  "option.autorefill.stack_pref.first_slot": "Slot Pertama",
+  "option.autorefill.refill_delay": "Delay Refill: %st (%sms)",
+
+  "option.autorefill.auto_totem": "Auto Switch Totem",
+  "option.autorefill.totem_mode": "Mode Totem",
+  "option.autorefill.totem_mode.on_pop": "Hanya Saat Pecah",
+  "option.autorefill.totem_mode.low_health": "Pecah + HP Rendah",
+  "option.autorefill.totem_mode.always_offhand": "Pecah + Offhand Kosong",
+  "option.autorefill.totem_search_hotbar": "Cari Totem di Hotbar",
+  "option.autorefill.totem_in_gui": "Tukar Saat GUI Terbuka",
+  "option.autorefill.totem_delay": "Delay Totem: %st (%sms)",
+  "option.autorefill.low_health_threshold": "Batas HP: %s (%s Hati)",
+  "option.autorefill.low_health_replace_offhand": "Ganti Offhand Saat HP Rendah",
+
+  "message.autorefill.toggle_prefix": "Auto Refill & Totem: ",
+  "message.autorefill.item_refilled": "Terisi ulang: %s",
+  "message.autorefill.totem_switched": "Totem diganti! Sisa cadangan: %s",
+  "message.autorefill.totem_equipped": "Totem dipasang ke Offhand! Sisa cadangan: %s",
+  "message.autorefill.totem_empty": "Totem pecah! Tidak ada Totem cadangan tersisa!"
+}

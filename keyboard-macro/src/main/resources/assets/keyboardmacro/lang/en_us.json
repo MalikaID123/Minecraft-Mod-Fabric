@@ -1,0 +1,67 @@
+{
+  "key.category.keyboardmacro.general": "Keyboard Macro",
+  "key.keyboardmacro.settings": "Open Macro Settings",
+  "key.keyboardmacro.toggle": "Master Toggle ON/OFF",
+  "key.keyboardmacro.panic_stop": "Emergency Stop All Macros",
+
+  "screen.keyboardmacro.title": "Keyboard Macro Settings",
+  "screen.keyboardmacro.presets_header": "Presets (%s)",
+  "screen.keyboardmacro.editor_header": "Preset Editor",
+  "screen.keyboardmacro.no_preset": "No preset selected",
+
+  "option.keyboardmacro.enabled": "Mod",
+  "option.keyboardmacro.hud": "HUD",
+  "option.keyboardmacro.auto_stop_gui": "Auto-Stop GUI",
+  "option.keyboardmacro.notice": "Notices",
+  "option.keyboardmacro.concurrent": "Multi-Run",
+
+  "option.keyboardmacro.preset_name": "Preset Name",
+  "option.keyboardmacro.preset_enabled": "Preset",
+  "option.keyboardmacro.trigger_key": "Trigger",
+  "option.keyboardmacro.mode": "Mode",
+  "option.keyboardmacro.block_trigger": "Block Original",
+  "option.keyboardmacro.loop_interval": "Loop Gap (ms)",
+
+  "mode.keyboardmacro.once": "Once",
+  "mode.keyboardmacro.once.short": "Once",
+  "mode.keyboardmacro.hold_repeat": "Hold Repeat",
+  "mode.keyboardmacro.hold_repeat.short": "Hold",
+  "mode.keyboardmacro.toggle_loop": "Toggle Loop",
+  "mode.keyboardmacro.toggle_loop.short": "Loop",
+
+  "button.keyboardmacro.new_preset": "+ New",
+  "button.keyboardmacro.duplicate_preset": "Copy",
+  "button.keyboardmacro.delete_preset": "Delete",
+  "button.keyboardmacro.stop_all": "Stop All Macros",
+  "button.keyboardmacro.reset": "Reset Defaults",
+  "button.keyboardmacro.capture_waiting": "> Press key... <",
+  "button.keyboardmacro.unbound": "- None -",
+
+  "column.keyboardmacro.step": "#",
+  "column.keyboardmacro.active": "On",
+  "column.keyboardmacro.key": "Macro Key (Max 6)",
+  "column.keyboardmacro.delay": "Delay (ms)",
+  "column.keyboardmacro.hold": "Hold (ms)",
+
+  "tooltip.keyboardmacro.trigger_capture": "Click, then press any keyboard key or mouse button. ESC cancels, Del/Backspace clears.",
+  "tooltip.keyboardmacro.step_capture": "Click, then press any keyboard or mouse button to execute at this step. ESC cancels, Del clears.",
+  "tooltip.keyboardmacro.delay_ms": "Delay in milliseconds AFTER this key before the next step (0-60000 ms). Tip: 1 MC tick = 50 ms.",
+  "tooltip.keyboardmacro.hold_ms": "Duration in milliseconds to hold this key down (0 = instant tap, 50 ms recommended for actions/movement).",
+  "tooltip.keyboardmacro.loop_interval": "Wait time in milliseconds between repetitions in Hold Repeat / Toggle Loop mode (0-60000 ms).",
+  "tooltip.keyboardmacro.block_trigger": "Prevents the trigger key's default Minecraft action from firing when this macro triggers.",
+
+  "hint.keyboardmacro.capturing": "Capturing input: press any key or mouse button (ESC = cancel, Del/Backspace = clear)",
+  "hint.keyboardmacro.timeline_empty": "Timeline: Add at least 1 Macro Key above to activate this preset.",
+  "hint.keyboardmacro.timeline_prefix": "Flow: ",
+  "hint.keyboardmacro.total_ms": "Total: %sms",
+  "hint.keyboardmacro.conflict": "Trigger conflict with: %s",
+  "hint.keyboardmacro.subtick_tip": "Tip: 1 MC tick = 50ms. Use >=50ms delay for slot-switch + click combos.",
+
+  "overlay.keyboardmacro.master_prefix": "Keyboard Macro: ",
+  "overlay.keyboardmacro.loop_started": "Macro Loop ON: ",
+  "overlay.keyboardmacro.loop_stopped": "Macro Loop OFF: ",
+  "overlay.keyboardmacro.panic_stopped": "All active macros stopped!",
+
+  "hud.keyboardmacro.title": "MACRO",
+  "hud.keyboardmacro.step": "%s [%s/%s]"
+}

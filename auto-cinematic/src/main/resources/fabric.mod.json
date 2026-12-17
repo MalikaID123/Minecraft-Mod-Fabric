@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "autocinematic",
+	"version": "${version}",
+	"name": "Auto Cinematic Camera",
+	"description": "Automatically enters a smooth orbiting cinematic camera around the player when AFK, with multiple camera modes, smart block collision, 21:9 letterbox, auto-hide HUD, and an in-game config screen.",
+	"authors": [
+		"AutoCinematic"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/autocinematic/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.autocinematic.AutoCinematicClient"
+		],
+		"modmenu": [
+			"com.autocinematic.compat.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		{
+			"config": "autocinematic.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": ">=21.0.0"
+	}
+}

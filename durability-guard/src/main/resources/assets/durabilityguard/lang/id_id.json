@@ -1,0 +1,7 @@
+{
+  "message.durabilityguard.tool_locked": "⚠ %s mencapai durability 1! Perbaiki dulu untuk digunakan.",
+  "message.durabilityguard.armor_depleted": "⚠ %s mencapai durability 1! Pertahanan & enchantment nonaktif sampai diperbaiki.",
+  "tooltip.durabilityguard.tool_locked": "⚠ Terkunci di Durability 1 — Perbaiki untuk digunakan",
+  "tooltip.durabilityguard.armor_depleted": "⚠ Durability 1 — Pertahanan & enchantment nonaktif (kecuali Mending/Unbreaking)",
+  "tooltip.durabilityguard.protected": "🛡 Dilindungi Durability Guard (berhenti aman di durability 1)"
+}

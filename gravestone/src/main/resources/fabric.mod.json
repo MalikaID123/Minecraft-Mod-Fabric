@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "gravestone",
+  "version": "${version}",
+  "name": "Gravestone",
+  "description": "Menyimpan seluruh inventaris pemain ke dalam batu nisan saat mati, lengkap dengan item Obituary, preview 3D karakter, entitas Player Ghost, perintah /restore, dan pengaturan lengkap untuk Minecraft 26.3 Fabric.",
+  "authors": [
+    "Custom"
+  ],
+  "license": "MIT",
+  "icon": "assets/gravestone/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.custom.gravestone.GravestoneMod"
+    ],
+    "client": [
+      "com.custom.gravestone.GravestoneClient"
+    ],
+    "modmenu": [
+      "com.custom.gravestone.compat.GravestoneModMenuCompat"
+    ]
+  },
+  "mixins": [
+    "gravestone.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

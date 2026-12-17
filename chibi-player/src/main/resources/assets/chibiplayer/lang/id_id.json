@@ -1,0 +1,42 @@
+{
+  "key.category.chibiplayer.general": "Chibi Player",
+  "key.chibiplayer.toggle": "Aktif/Nonaktifkan Chibi",
+  "key.chibiplayer.settings": "Buka Pengaturan Chibi",
+
+  "screen.chibiplayer.title": "Pengaturan Chibi Player",
+  "screen.chibiplayer.preview_title": "Pratinjau 3D Langsung",
+  "screen.chibiplayer.preview_no_player": "Masuk ke world untuk melihat Pratinjau 3D",
+  "screen.chibiplayer.visual_height": "Visual: %s blok",
+  "screen.chibiplayer.hitbox_unchanged": "Hitbox: 1.80m | Mata: 1.62m (Tetap)",
+  "screen.chibiplayer.toggle_notice": "Chibi Player: ",
+
+  "option.chibiplayer.enabled": "Mode Chibi",
+  "option.chibiplayer.target_mode": "Target",
+  "option.chibiplayer.preset": "Preset",
+  "option.chibiplayer.overall_scale": "Skala Total: %sx",
+  "option.chibiplayer.head_scale": "Ukuran Kepala: %sx",
+  "option.chibiplayer.body_scale": "Badan & Lengan: %sx",
+  "option.chibiplayer.leg_scale_y": "Panjang Kaki: %sx",
+  "option.chibiplayer.adjust_nametag": "Tinggi NameTag",
+  "option.chibiplayer.adjust_shadow": "Ukuran Bayangan",
+  "option.chibiplayer.adjust_sitting": "Posisi Duduk",
+  "option.chibiplayer.include_mannequins": "Ubah Mannequin",
+  "option.chibiplayer.first_person_hand": "Tangan 1st-Person",
+  "option.chibiplayer.toggle_notice": "Notifikasi Toggle",
+  "option.chibiplayer.reset": "Reset Default",
+
+  "target.chibiplayer.all_players": "Semua Player",
+  "target.chibiplayer.self_only": "Diri Sendiri",
+
+  "preset.chibiplayer.classic": "Classic Chibi",
+  "preset.chibiplayer.kawaii": "Kawaii Chibi",
+  "preset.chibiplayer.pocket": "Pocket Chibi",
+  "preset.chibiplayer.mini": "Mini Player",
+  "preset.chibiplayer.custom": "Kustom",
+
+  "preset.chibiplayer.short.classic": "Classic",
+  "preset.chibiplayer.short.kawaii": "Kawaii",
+  "preset.chibiplayer.short.pocket": "Pocket",
+  "preset.chibiplayer.short.mini": "Mini",
+  "preset.chibiplayer.short.custom": "Kustom"
+}

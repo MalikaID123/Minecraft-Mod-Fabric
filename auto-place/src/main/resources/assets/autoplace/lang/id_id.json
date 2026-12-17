@@ -1,0 +1,64 @@
+{
+  "key.category.autoplace.general": "Auto Place",
+  "key.autoplace.toggle_auto_place": "Aktif/Nonaktif Auto Place",
+  "key.autoplace.toggle_random_block": "Aktif/Nonaktif Random Block Place",
+  "key.autoplace.settings": "Buka Pengaturan Auto Place",
+
+  "screen.autoplace.title": "Auto Place — Pengaturan",
+  "screen.autoplace.status_auto": "Auto Place: ",
+  "screen.autoplace.status_random": "Random Block: ",
+  "screen.autoplace.status_source": "Sumber: ",
+  "screen.autoplace.source_random": "Random Hotbar",
+  "screen.autoplace.source_offhand": "Off-Hand",
+
+  "tab.autoplace.auto_place": "Auto Place",
+  "tab.autoplace.random_block": "Random Block Place",
+
+  "option.autoplace.auto_enabled": "Auto Place",
+  "option.autoplace.use_random_hotbar": "Pakai Random Block Place",
+  "option.autoplace.anti_rebreak": "Anti Hancur Ulang",
+  "option.autoplace.skip_same_block": "Lewati Block Sama",
+  "option.autoplace.place_delay": "Jeda Pasang: %s tick (%s ms)",
+  "option.autoplace.swing_hand": "Animasi Ayun Tangan",
+  "option.autoplace.show_notice": "Notifikasi Toggle",
+
+  "option.autoplace.random_enabled": "Random Block",
+  "option.autoplace.random_manual": "Swap Manual",
+  "option.autoplace.only_selected_slot": "Hanya Slot Terpilih",
+  "option.autoplace.show_markers": "Tanda Hotbar",
+  "option.autoplace.show_percent": "Badge % Hotbar",
+  "option.autoplace.marker_color": "Warna",
+  "option.autoplace.reset": "Reset Default",
+
+  "button.autoplace.equalize": "Bagi Rata",
+  "button.autoplace.normalize": "Normalisasi 100%",
+  "button.autoplace.clear_slots": "Kosongkan Slot",
+
+  "color.autoplace.aqua": "Aqua",
+  "color.autoplace.gold": "Emas",
+  "color.autoplace.green": "Hijau",
+  "color.autoplace.magenta": "Magenta",
+  "color.autoplace.red": "Merah",
+  "color.autoplace.white": "Putih",
+
+  "screen.autoplace.auto_hint_offhand": "Hancurkan block untuk otomatis memasang block yang berada di Off-Hand tepat di posisi tersebut.",
+  "screen.autoplace.auto_hint_random": "Mode gabungan aktif: Auto Place memasang block acak dari slot hotbar terpilih tanpa mengacak posisi hotbar.",
+  "screen.autoplace.hotbar_picker_hint": "Klik slot hotbar (1-9) untuk memilih lokasi Random Block Place:",
+  "screen.autoplace.slot_slider": "#%s: %s%% (%s%%)",
+  "screen.autoplace.slot_slider_off": "#%s: OFF",
+  "screen.autoplace.weight_summary": "Slot Terpilih: %s/9  |  Total Input: %s%%  |  Rasio efektif otomatis dinormalisasi ke 100%%",
+  "screen.autoplace.weight_summary_empty": "Belum ada slot hotbar yang dipilih. Klik slot (1-9) di atas untuk memilih.",
+
+  "tooltip.autoplace.auto_enabled": "Otomatis menempatkan block pengganti tepat di lokasi block yang baru saja dihancurkan.",
+  "tooltip.autoplace.use_random_hotbar": "Saat Auto Place dan Random Block Place sama-sama aktif, mengambil block acak langsung dari slot hotbar terpilih tanpa mengubah posisi tool di Main Hand. Kembali ke Off-Hand jika slot terpilih kosong.",
+  "tooltip.autoplace.anti_rebreak": "Mencegah block yang baru dipasang oleh Auto Place langsung ikut hancur kembali saat menahan klik-kiri.",
+  "tooltip.autoplace.skip_same_block": "Lewati Auto Place jika tipe block yang dihancurkan sama persis dengan block pengganti.",
+  "tooltip.autoplace.place_delay": "Jeda sebelum Auto Place dieksekusi setelah block hancur. 0 tick = instan di akhir tick yang sama (aman paket).",
+  "tooltip.autoplace.random_manual": "Otomatis berpindah ke slot hotbar terpilih secara acak setelah memasang block manual dengan klik kanan.",
+  "tooltip.autoplace.only_selected_slot": "Saat pasang manual, hanya melakukan swap acak jika slot yang sedang dipakai termasuk dalam slot hotbar terpilih.",
+  "tooltip.autoplace.equalize": "Membagi rata 100% ke seluruh slot hotbar yang sedang dipilih.",
+  "tooltip.autoplace.normalize": "Menyesuaikan bobot saat ini secara proporsional agar totalnya tepat 100%.",
+
+  "message.autoplace.auto_toggle_prefix": "Auto Place: ",
+  "message.autoplace.random_toggle_prefix": "Random Block Place: "
+}
